@@ -293,15 +293,31 @@ input {
 
 .cta-actions {
   display: grid;
-  gap: 0.45rem;
+  gap: 0.4rem;
   justify-items: stretch;
 }
 
-.contact-links,
-.dialog-note {
+.contact-block {
+  display: grid;
+  gap: 0.05rem;
+}
+
+.cta .contact-prompt {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.82rem;
+  line-height: 1.35;
+}
+
+.contact-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.35rem 0.85rem;
+  gap: 0.2rem 0.85rem;
+}
+
+.dialog-note {
+  display: block;
+  line-height: 1.45;
 }
 
 .contact-links {
@@ -316,12 +332,20 @@ input {
   text-underline-offset: 0.15em;
 }
 
-.contact-links a,
-.dialog-note a {
+.contact-links a {
   display: inline-flex;
   align-items: center;
-  min-height: 2.5rem;
-  padding: 0.35rem 0;
+  min-height: 2.15rem;
+  padding: 0.2rem 0;
+}
+
+.dialog-note a {
+  display: inline;
+}
+
+.contact-links a[href^="tel:"],
+.dialog-note a[href^="tel:"] {
+  white-space: nowrap;
 }
 
 .ghost-button {
@@ -521,6 +545,12 @@ input:focus {
 
   .cta-actions {
     justify-items: end;
+  }
+
+  .contact-block {
+    justify-items: end;
+    text-align: right;
+    max-width: 22rem;
   }
 
   .contact-links {
