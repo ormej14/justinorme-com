@@ -154,7 +154,8 @@ input {
 .identity,
 .honesty,
 .cta,
-.price {
+.price,
+.contact-row {
   padding: 1rem 1.05rem;
 }
 
@@ -281,9 +282,14 @@ input {
   max-width: 18ch;
 }
 
+.service-close {
+  display: grid;
+  min-height: 0;
+}
+
 .cta {
   display: grid;
-  gap: 0.9rem;
+  gap: 0.9rem 1.25rem;
   align-items: center;
 }
 
@@ -291,28 +297,31 @@ input {
   font-size: 1.2rem;
 }
 
-.cta-actions {
-  display: grid;
-  gap: 0.4rem;
-  justify-items: stretch;
+.cta-copy p {
+  max-width: 28rem;
 }
 
-.contact-block {
-  display: grid;
-  gap: 0.05rem;
+.contact-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.35rem 1.25rem;
+  border-top: 1px solid var(--rule);
 }
 
-.cta .contact-prompt {
+.contact-prompt {
   margin: 0;
   color: var(--ink-soft);
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   line-height: 1.35;
 }
 
 .contact-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.2rem 0.85rem;
+  align-items: center;
+  gap: 0.15rem 0.95rem;
 }
 
 .dialog-note {
@@ -322,7 +331,7 @@ input {
 
 .contact-links {
   margin: 0;
-  font-size: 0.86rem;
+  font-size: 0.82rem;
 }
 
 .contact-links a,
@@ -335,8 +344,8 @@ input {
 .contact-links a {
   display: inline-flex;
   align-items: center;
-  min-height: 2.15rem;
-  padding: 0.2rem 0;
+  min-height: 2rem;
+  padding: 0.15rem 0;
 }
 
 .dialog-note a {
@@ -500,6 +509,14 @@ input:focus {
 
   .sheet-body {
     grid-template-columns: minmax(320px, 0.9fr) minmax(0, 1.2fr);
+    grid-template-rows: minmax(0, 1fr) auto auto;
+  }
+
+  .col-left,
+  .col-right {
+    display: grid;
+    grid-template-rows: subgrid;
+    grid-row: 1 / span 3;
   }
 
   .col-left {
@@ -517,19 +534,14 @@ input:focus {
   .price,
   .honesty,
   .cta,
-  .monday {
+  .contact-row,
+  .monday,
+  .service-close {
     min-height: 0;
   }
 
-  .identity,
-  .price,
-  .honesty,
-  .cta {
-    flex: 0 0 auto;
-  }
-
   .monday {
-    flex: 1 1 auto;
+    min-height: 0;
   }
 
   .monday-list li {
@@ -537,24 +549,39 @@ input:focus {
     align-items: center;
   }
 
+  .price {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
   .cta {
-    grid-template-columns: 1fr auto;
-    gap: 1rem;
-    align-items: end;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 1.15rem 1.5rem;
+    align-items: center;
   }
 
-  .cta-actions {
-    justify-items: end;
+  .cta-button {
+    justify-self: end;
   }
 
-  .contact-block {
-    justify-items: end;
-    text-align: right;
-    max-width: 22rem;
+  .contact-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 0.75rem 1rem;
   }
 
   .contact-links {
     justify-content: flex-end;
+    margin-left: 0;
+    gap: 0.15rem 0.75rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .contact-prompt {
+    white-space: nowrap;
   }
 }
 
@@ -570,7 +597,8 @@ input:focus {
   .identity,
   .price,
   .honesty,
-  .cta {
+  .cta,
+  .contact-row {
     padding-top: 0.75rem;
     padding-bottom: 0.75rem;
   }
@@ -598,6 +626,7 @@ input:focus {
   .honesty,
   .cta,
   .price,
+  .contact-row,
   .monday .kicker,
   .monday-list li,
   .sheet-header,
@@ -627,6 +656,16 @@ input:focus {
   }
 
   .cta-button {
+    width: 100%;
+  }
+
+  .contact-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.15rem;
+  }
+
+  .contact-links {
     width: 100%;
   }
 
