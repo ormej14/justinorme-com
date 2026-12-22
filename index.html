@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Justin Orme · Weekly Sermon Publishing</title>
+    <meta
+      name="description"
+      content="I publish your service and sermon every Monday. $100/month, month-to-month. Try one Sunday free."
+    />
+    <meta property="og:title" content="Justin Orme · Weekly Sermon Publishing" />
+    <meta property="og:image" content="/og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="page">
+      <article class="sheet" id="main">
+        <header class="sheet-header">
+          <p>
+            <span class="header-full">Justin Orme — Sermon Publishing</span>
+            <span class="header-short">Justin Orme</span>
+          </p>
+          <p>justinorme.com</p>
+        </header>
+
+        <div class="sheet-body">
+          <section class="col col-left" aria-label="Justin Orme">
+            <figure class="portrait">
+              <img
+                src="/justin-portrait.jpg"
+                alt="Justin Orme smiling with a talkback microphone in front of a live audio console"
+                width="1200"
+                height="900"
+              />
+            </figure>
+
+            <div class="identity">
+              <h1>Justin Orme.</h1>
+              <p>
+                Touring live audio engineer and real church tech guy, with church-staff roots in Tennessee and
+                Wisconsin. I publish your service and sermon every Monday.
+              </p>
+            </div>
+
+            <div class="price">
+              <p class="price-amount"><span>$100</span><span class="price-unit">/mo</span></p>
+              <p class="price-note">~$25 a Sunday · month-to-month · no contract</p>
+            </div>
+          </section>
+
+          <section class="col col-right" aria-label="Weekly service">
+            <div class="monday">
+              <p class="kicker">Every Monday</p>
+              <ol class="monday-list">
+                <li>
+                  <span class="num">01</span>
+                  <h2>Video &amp; audio</h2>
+                  <p>Trimmed sermon (or service), intro/outro, A/V sync fixes, cleaned-up audio.</p>
+                </li>
+                <li>
+                  <span class="num">02</span>
+                  <h2>Graphics &amp; notes</h2>
+                  <p>Custom thumbnails, podcast art, summaries, clickable chapters.</p>
+                </li>
+                <li>
+                  <span class="num">03</span>
+                  <h2>Publishing</h2>
+                  <p>YouTube/Vimeo, Apple Podcasts/Spotify, church app, and website.</p>
+                </li>
+                <li>
+                  <span class="num">04</span>
+                  <h2>Optional extras</h2>
+                  <p>Captioned vertical clips, transcripts, small-group questions.</p>
+                </li>
+              </ol>
+            </div>
+
+            <div class="honesty">
+              <h2>Flexible if your church’s budget is tight.</h2>
+              <p>
+                I use AI and automation for the repetitive tech work and personally review every file before it goes
+                live. Totally understand if your church isn’t comfortable with AI tools.
+              </p>
+            </div>
+
+            <div class="cta">
+              <div>
+                <h2>Try one Sunday free.</h2>
+                <p>Send a public livestream link. Files and thumbnail arrive Monday. No logins needed.</p>
+              </div>
+              <div class="cta-actions">
+                <button class="cta-button" type="button" id="open-sample">Send a Sunday link →</button>
+                <p class="contact-links">
+                  <a href="mailto:justinormetouring@gmail.com">justinormetouring@gmail.com</a>
+                  <a href="tel:+17158157234">(715) 815-7234</a>
+                </p>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <footer class="sheet-footer">
+          <p>Tennessee · Wisconsin</p>
+          <p>Month-to-month</p>
+        </footer>
+      </article>
+    </div>
+
+    <dialog class="sample-dialog" id="sample-dialog" aria-labelledby="sample-title">
+      <form method="dialog" class="dialog-close-row">
+        <button class="icon-button" value="cancel" aria-label="Close sample request">Close</button>
+      </form>
+
+      <form id="sample-form" novalidate>
+        <p class="kicker">Free Monday sample</p>
+        <h2 id="sample-title">Try one Sunday free.</h2>
+        <p class="dialog-lede">Church name, email, and a public livestream link. No logins needed.</p>
+
+        <div class="field">
+          <label for="church-name">Church name</label>
+          <input id="church-name" name="churchName" type="text" autocomplete="organization" required />
+          <p class="field-error" id="church-name-error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required />
+          <p class="field-error" id="email-error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="stream-link">Public livestream URL</label>
+          <input id="stream-link" name="streamLink" type="url" inputmode="url" placeholder="https://" required />
+          <p class="field-error" id="stream-link-error" hidden></p>
+        </div>
+
+        <button class="cta-button" type="submit">Prepare request →</button>
+        <p class="dialog-note">
+          Or email
+          <a href="mailto:justinormetouring@gmail.com">justinormetouring@gmail.com</a>
+          or text
+          <a href="tel:+17158157234">(715) 815-7234</a>.
+        </p>
+      </form>
+
+      <div class="confirm" id="confirm-card" hidden>
+        <p class="kicker">Request ready</p>
+        <h2>Copy this and email Justin.</h2>
+        <p>This page does not store your details. Send the note to justinormetouring@gmail.com.</p>
+        <pre id="request-summary" class="request-summary"></pre>
+        <div class="confirm-actions">
+          <button class="cta-button" type="button" id="copy-request">Copy request</button>
+          <a class="ghost-button" id="email-request" href="mailto:justinormetouring@gmail.com">Email Justin</a>
+          <button class="ghost-button" type="button" id="edit-request">Edit</button>
+        </div>
+        <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+      </div>
+    </dialog>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
