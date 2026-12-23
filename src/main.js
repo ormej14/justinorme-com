@@ -99,7 +99,7 @@ form.addEventListener("submit", (event) => {
 
   summaryEl.textContent = summary;
   emailLink.href = `mailto:${JUSTIN_EMAIL}?subject=${encodeURIComponent(
-    `Free Monday sample — ${data.churchName}`,
+    `Free Monday sample: ${data.churchName}`,
   )}&body=${encodeURIComponent(summary)}`;
 
   form.hidden = true;
