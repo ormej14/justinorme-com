@@ -90,7 +90,7 @@ form.addEventListener("submit", (event) => {
   if (!data) return;
 
   const summary = [
-    "Free Monday sample request",
+    "Free Sunday sample request",
     `To: ${JUSTIN_EMAIL}`,
     `Church: ${data.churchName}`,
     `Email: ${data.email}`,
@@ -99,7 +99,7 @@ form.addEventListener("submit", (event) => {
 
   summaryEl.textContent = summary;
   emailLink.href = `mailto:${JUSTIN_EMAIL}?subject=${encodeURIComponent(
-    `Free Monday sample: ${data.churchName}`,
+    `Free Sunday sample: ${data.churchName}`,
   )}&body=${encodeURIComponent(summary)}`;
 
   form.hidden = true;
